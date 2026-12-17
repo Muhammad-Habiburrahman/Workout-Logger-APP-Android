@@ -1,0 +1,30 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Head -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M29,10.5 a3.4,3.4 0 1,0 0,6.8 a3.4,3.4 0 1,0 0,-6.8" />
+    <!-- Arms forward for squat balance -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.2"
+        android:pathData="M25.5,19 L39,19" />
+    <!-- Angled torso + horizontal thigh + vertical shin (deep squat) -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="4.4"
+        android:pathData="M25.5,19 L14.5,29.5 L30.5,29.5 L27.5,41.5" />
+    <!-- Foot -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.2"
+        android:pathData="M27.5,41.5 L34,41.5" />
+</vector>

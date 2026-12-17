@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Workout Logger</string>
+    <string name="subtitle_header">Simpan plan latihanmu, lalu tekan Mulai untuk Fokus Mode</string>
+    <string name="label_rest_timer">REST TIMER</string>
+    <string name="timer_default">01:00</string>
+    <string name="preset_30s">30s</string>
+    <string name="preset_60s">60s</string>
+    <string name="preset_90s">90s</string>
+    <string name="action_start">Mulai</string>
+    <string name="action_running">Berjalan&#8230;</string>
+    <string name="action_reset">Reset</string>
+    <string name="focus_mode_badge">FOKUS MODE • SESI ISTIRAHAT</string>
+    <string name="action_exit_focus">Keluar Fokus</string>
+    <string name="label_next_plan">NEXT PLAN WORKOUT</string>
+    <string name="action_next_plan">Selesai Set &amp; Lanjut Plan</string>
+    <string name="action_finish_plan">Selesai Workout Plan</string>
+    <string name="section_log_set">Tambah Plan Set Baru</string>
+    <string name="label_category">Pilih Kategori Gerakan</string>
+    <string name="cat_push">Push</string>
+    <string name="cat_pull">Pull</string>
+    <string name="cat_legs">Legs</string>
+    <string name="cat_cardio">Cardio</string>
+    <string name="hint_exercise_name">Nama latihan (mis. Bench Press)</string>
+    <string name="hint_weight">Beban (kg)</string>
+    <string name="hint_reps">Repetisi</string>
+    <string name="action_save_set">Simpan Set</string>
+    <string name="section_history">Plan Latihan Tersimpan</string>
+    <string name="empty_history">Belum ada plan latihan.\nSimpan set terlebih dahulu sebelum menekan Mulai!</string>
+    <string name="cd_edit">Edit</string>
+    <string name="cd_delete">Hapus</string>
+    <string name="sample_exercise">Bench Press</string>
+    <string name="sample_detail">60 kg × 10 reps</string>
+</resources>

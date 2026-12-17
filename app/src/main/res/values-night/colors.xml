@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Surface & Text -->
+    <color name="bg_screen">#0B1120</color>
+    <color name="bg_card">#1E293B</color>
+    <color name="bg_input">#0F172A</color>
+    <color name="border_card">#334155</color>
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#94A3B8</color>
+
+    <!-- Brand & Accents -->
+    <color name="accent_primary">#3B82F6</color>
+    <color name="accent_primary_dark">#2563EB</color>
+    <color name="accent_primary_soft">#1E3A8A</color>
+
+    <!-- Timer Card -->
+    <color name="timer_card_start">#172554</color>
+    <color name="timer_card_end">#0F172A</color>
+    <color name="timer_text">#F8FAFC</color>
+    <color name="timer_label">#93C5FD</color>
+    <color name="timer_preset_bg">#1E293B</color>
+    <color name="timer_preset_active_bg">#3B82F6</color>
+
+    <!-- Action Icon Tints -->
+    <color name="icon_edit_bg">#1E3A8A</color>
+    <color name="icon_edit_tint">#93C5FD</color>
+    <color name="icon_delete_bg">#450A0A</color>
+    <color name="icon_delete_tint">#FCA5A5</color>
+
+    <!-- Category Badge Colors -->
+    <color name="cat_push_bg">#1E3A8A</color>
+    <color name="cat_push_text">#93C5FD</color>
+    <color name="cat_pull_bg">#064E3B</color>
+    <color name="cat_pull_text">#6EE7B7</color>
+    <color name="cat_legs_bg">#78350F</color>
+    <color name="cat_legs_text">#FCD34D</color>
+    <color name="cat_cardio_bg">#881337</color>
+    <color name="cat_cardio_text">#FDA4AF</color>
+</resources>
